@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feliz Cumpleaños</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+   <!-- PANTALLA 1: carga (PASTEL HECHO CON CSS + DEGRADADO DE FONDO) -->
+<section id="pantalla1" class="center">
+        <div class="pastel-css">
+            <div class="capa capa1"></div>
+            <div class="capa capa2"></div>
+            <div class="capa capa3"></div>
+
+            <div class="vela1"><div class="fuego1"></div></div>
+            <div class="vela2"><div class="fuego1"></div></div>
+            <div class="vela3"><div class="fuego1"></div></div>
+        </div>
+
+
+    <div class="loader"><div class="barra"></div></div>
+    <p id="porcentaje">Cargando pastel de cumpleaños... 0%</p>
+</section>
+
+<!-- ================= PANTALLA 2 ================= -->
+<section id="pantalla2" class="hidden center">
+  <div class="foto-container">
+    <img src="imagenes/img1.jpeg" alt="Andreina" class="foto-cumple">
+    <div class="mensaje-cumple">¡Feliz Cumpleaños, Andreina! ❤️</div>
+  </div>
+  <button id="clickMe">Click Me!</button>
+</section>
+
+
+  <!-- PANTALLA 3: reproductor, mensaje y carrusel -->
+<section id="pantalla3" class="hidden">
+  <!-- Fondo borroso -->
+  <div class="fondo-blur"></div>
+
+  <div class="contenido">
+    <!-- Reproductor -->
+    <div class="player">
+      <img id="portada" src="imagenes/muscp1.jpg" alt="portada">
+      <h3 id="titulo">Happy Birthday To You</h3>
+      <audio id="audio" src="musica/feliz_cumple.mp3"></audio>
+      <input type="range" id="barraAudio" min="0" value="0">
+      <div class="controles">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+      </div>
+    </div>
+
+    <!-- Mensaje debajo del reproductor -->
+    <div class="mensaje">
+      <h2 id="textoPersonal">✨🌱Hoy es un día muy especial, un día para celebrar la vida, la       amistad y todo lo que has logrado. 🌈Quiero que sepas que eres una persona muy importante para mí, alguien que valoro y aprecio profundamente. 🤗💖🥰
+      🫶Eres increíble, con un corazón noble 💛y una sonrisa que ilumina cualquier lugar 😊. En tu cumpleaños 🎂🎈 deseo que tu día esté lleno de amor ❤️, alegría 🥳y momentos inolvidables 💖. Quiero que sepas que te quiero mucho 💕 y que siempre podrás contar conmigo 🤗.
+      🎉¡Feliz cumpleaños! 🎂 Que este día sea el inicio de un año maravilloso ✨, lleno de oportunidades 🎁, sueños cumplidos 💫 y nuevas experiencias 🌟. Que sigas siendo la persona especial que eres y que nunca pierdas tu esencia ✨💖.
+      💌 Mis deseos son infinitos, aunque las palabras sean pocas ✨. Mi corazón es pequeño ante el gran cariño que te tengo 💖; pero sobre todo, doy gracias a la vida 🌎 por tu existencia ⭐.
+      ✨ Con todo mi cariño y sinceridad, te deseo un feliz cumpleaños 🥳🎂. Aunque no pueda darte un abrazo 🤗 o saludarte en persona 👋, quiero que sepas que mi mayor deseo es verte feliz 🥰.
+      🎉 Espero que recuerdes este día con una gran sonrisa 😊 y lo disfrutes al máximo 🌈, como merece alguien tan especial ⭐.
+      ¡Feliz cumpleaños! 🎉🥳👑💖.
+      </h2>
+    </div>
+
+    <!-- Carrusel 3D -->
+    <div class="orbit-container">
+      <div class="orbit">
+        <img src="imagenes/cp2.jpg" alt="">
+        <img src="imagenes/gifs-cp2.jpg" alt="">
+        <img src="imagenes/gifs-cp.gif" alt="">
+        <img  class="gif"  src="imagenes/cp3.jpg" alt="">
+        <img src="imagenes/cp1.jpg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
